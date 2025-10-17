@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center; 
+            background: lightgray;
+            flex-wrap: wrap;
+        }
+        .item {
+            background-color: royalblue;
+            color: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            width: 100px;
+        }
+        .flex-1 {
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 200px;
+        }
+        .flex-2 {
+            flex-grow: 2;
+            align-self: flex-end;
+        }
+        .flex-3 {
+            flex-grow: 3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <div class="item flex-1">Box 1</div>
+         <div class="item flex-2">Box 2</div>
+        <div class="item flex-3">Box 3</div>
+    </div>
+</body>
+</html>

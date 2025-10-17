@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: maroon;
+        padding: 10px 20px;
+        color: white;
+    }
+    .menu {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+    }
+    main {
+        padding: 20px;
+    }
+    .cards {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .card {
+        background-color: brown;
+        color: white;
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 200px;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Universitas Harkat Negeri</div>
+        <ul class="menu">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <main>
+        <div class="cards">
+            <div class="card">Artikel 1</div>
+            <div class="card">Artikel 2</div>
+            <div class="card">Artikel 3</div>
+            <div class="card">Artikel 4</div>
+        </div>
+    </main>
+</body>
+</html>
